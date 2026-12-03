@@ -2,8 +2,8 @@
 class Mindfork < Formula
   desc "Terminal AI chat with memory: local models via llama.cpp, or the clouds"
   homepage "https://mindfork.io"
-  url "https://github.com/vshylov/mindfork-rs/releases/download/v0.29.0/mindfork-rs-v0.29.0-aarch64-macos.tar.gz"
-  sha256 "e3728eded6dedacab3b16e299dad29633018e7b1ac2828f32783f196a0ba8dcb"
+  url "https://github.com/vshylov/mindfork-rs/releases/download/v0.30.0/mindfork-rs-v0.30.0-aarch64-macos.tar.gz"
+  sha256 "4138d78758475b66bfc4a3dc862cdb0f9133899618f356166de7c42a183a6002"
   license "MIT"
 
   # The release builds macOS for Apple Silicon only: an Intel Mac would have
